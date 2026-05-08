@@ -34,7 +34,7 @@ const Sidebar = () => {
 
 const App = () => {
   return (
-    <Router>
+    <Router basename="/college-management-system">
       <div className="app-container">
         <Sidebar />
         <div className="main-content">
