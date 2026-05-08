@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, NavLink } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route, NavLink } from 'react-router-dom';
 import { 
   LayoutDashboard, Users, Building2, GraduationCap, 
   BookOpen, UserCheck, ClipboardCheck, FileBarChart, History
@@ -34,7 +34,7 @@ const Sidebar = () => {
 
 const App = () => {
   return (
-    <Router basename="/college-management-system">
+    <Router>
       <div className="app-container">
         <Sidebar />
         <div className="main-content">
