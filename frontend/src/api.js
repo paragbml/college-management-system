@@ -1,6 +1,10 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://collegedb-api-parag.loca.lt/api';
+
+// Add localtunnel bypass header to all requests
+axios.defaults.headers.common['Bypass-Tunnel-Reminder'] = 'true';
+axios.defaults.headers.common['User-Agent'] = 'college-management-app';
 
 // Dashboard
 export const getDashboardStats = () => axios.get(`${API_URL}/dashboard-stats`);
